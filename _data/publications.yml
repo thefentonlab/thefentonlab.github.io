@@ -12,8 +12,9 @@
 
 - number: 25
   cite: >
-    Ratheesh, B.P.; Fenton, J.L.<sup>*</sup> "Topochemical Cu<sub>2</sub>S elimination during the colloidal growth of α-BaCu<sub>2</sub>S<sub>2</sub> nanocrystals" <em>In revision</em>
-    <strong>2026</strong>.
+    Ratheesh, B.P.; Fenton, J.L.<sup>*</sup> "Topochemical Cu<sub>2</sub>S elimination during the colloidal growth of α-BaCu<sub>2</sub>S<sub>2</sub> nanocrystals" <em>ACS Nano</em>
+    <strong>2026</strong>, ASAP.
+  doi: https://doi.org/10.1021/acsnano.6c19245
   image: toc/acsnano2026.jpg
 
 - number: 24
@@ -23,7 +24,6 @@
   doi: https://doi.org/10.1021/acs.chemmater.6c01898
   image: toc/chemmatperspective.jpg
   note: Invited Up-and-Coming Perspective
-  note: Featured on the Front Cover of <em>Chem. Mater.</em>
 
 - number: 23
   cite: >
